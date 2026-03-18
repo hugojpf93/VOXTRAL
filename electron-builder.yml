@@ -1,0 +1,30 @@
+appId: com.voxtral.app
+productName: VOXTRAL
+copyright: Copyright (c) 2025-2026
+
+directories:
+  buildResources: build
+  output: dist
+
+files:
+  - "out/**/*"
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  artifactName: "${productName}-Setup-${version}.${ext}"
+  signAndEditExecutable: false
+  sign: null
+
+nsis:
+  oneClick: false
+  perMachine: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: always
+  createStartMenuShortcut: true
+  shortcutName: VOXTRAL
+
+publish: null

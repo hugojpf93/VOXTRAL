@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+/* Custom title bar drag region */
+.app-drag-region {
+  -webkit-app-region: drag;
+}
+
+.no-drag {
+  -webkit-app-region: no-drag;
+}
+
+.title-bar {
+  -webkit-app-region: drag;
+}
+
+.title-bar button,
+.title-bar a,
+.title-bar input {
+  -webkit-app-region: no-drag;
+}
+
+/* Slide-in animation for settings panel */
+@keyframes slide-in {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in {
+  animation: slide-in 0.2s ease-out;
+}
+
+/* Voxtral result styling */
+.voxtral-result .instruction-block {
+  margin: 16px 0;
+  padding: 12px 16px;
+  background-color: #fef3c7;
+  border-left: 3px solid #f59e0b;
+  border-radius: 0 8px 8px 0;
+}
+
+.voxtral-result .instruction-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #92400e;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.voxtral-result .instruction-content {
+  font-size: 14px;
+  color: #78350f;
+  line-height: 1.6;
+}
+
+.voxtral-result .dictation-block {
+  margin: 16px 0;
+  padding: 0 4px;
+}
+
+.voxtral-result .dictation-block p {
+  margin: 8px 0;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #1e293b;
+}
+
+.voxtral-result .dictation-block strong {
+  font-weight: 600;
+}
+
+.voxtral-result .dictation-block em {
+  font-style: italic;
+}
+
+.voxtral-result .dictation-block u {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8;
+}
+
+/* Override Electron default focus styles */
+*:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
